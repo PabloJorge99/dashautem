@@ -1,0 +1,7 @@
+[theme]
+# Cores principais (preto & cinza)
+primaryColor = "#6B7280"             # cor de destaque (cinza)
+backgroundColor = "#0f1723"          # fundo principal (quase preto)
+secondaryBackgroundColor = "#1f2937" # seções e cards (cinza escuro)
+textColor = "#E5E7EB"                # texto claro para contraste
+font = "sans serif"                  # será sobrescrito pela CSS customizada
